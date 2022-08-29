@@ -1,5 +1,5 @@
 
-# Table of Contents
+Table of Contents
 [Arabic-Language-Acquisition]
 [Background]
 [Family-history]
