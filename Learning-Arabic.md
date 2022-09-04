@@ -1,31 +1,3 @@
-
-# Table of Contents
-[Arabic-Language-Acquisition]
-[Background]
-[Family-history]
-[Personal-Education]
-[Arabic-Language]
-[History]
-[Spread-of-Arabic]
-[Arabic-Literature]
-[Liturgical-Language]
-[Arabic-Dialects]
-[Dialects]
-[Egyptian]
-[Gulf]
-[Iraqi]
-[Levantine]
-[North-African]
-[Modern-Standard-Arabic-(MSA)]
-[Characteristics-of-the-Language]
-[Alphabet]
-[Grammar]
-[Personal-Education]
-[Tools]
-[Learning-Arabic]
-[Tips-for-Learning-Arabic]
-[Bibliography]
-
 # Arabic Language Acquisition
 
 ## Background
