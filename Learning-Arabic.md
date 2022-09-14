@@ -10,7 +10,9 @@ On my father’s side of the family, I have ancestors who studied the classical 
 
 I always loved hearing stories of the places that my grandfather traveled and worked. He took advantage of the opportunities to travel across the world. My father spent his childhood in Libya, living next to the Mediterranean Sea and seeing ruins from the Roman Empire when it occupied North Africa. My grandfather learned the culture of the people of Libya and fell in love with the region. 
 
-### Personal Education. When I went to college, I wanted to study archaeology. I was very much influenced by the stories of my father standing on the pyramids in Egypt and seeing the museum in Cairo. I wanted to immerse myself in different societies, cultures, and histories. I ended up focusing on Islamic Studies, and was able to study history, theology, philosophy, culture, and language. This is when I began my study of the Arabic language. 
+### Personal Education
+
+When I went to college, I wanted to study archaeology. I was very much influenced by the stories of my father standing on the pyramids in Egypt and seeing the museum in Cairo. I wanted to immerse myself in different societies, cultures, and histories. I ended up focusing on Islamic Studies, and was able to study history, theology, philosophy, culture, and language. This is when I began my study of the Arabic language. 
 	
 ## Arabic Language
 
@@ -30,7 +32,9 @@ Arabic has a very rich poetic tradition. It was an oral language and as such, st
 
 Famous Arab poets include al-Mutanabbi, Abu Nawas, Nizar Qabbani, Mahmoud Darwish, and Khalil Gubran. 
 
-### Liturgical Language. Arabic is a liturgical language for Muslims. Every Muslim performs their ritual prayers in Arabic, regardless of their native language. I am a native English speaker, and I perform my prayers in Arabic. I can go to a mosque in any country in the world and prayers will be performed in Arabic. 
+### Liturgical Language
+
+Arabic is a liturgical language for Muslims. Every Muslim performs their ritual prayers in Arabic, regardless of their native language. I am a native English speaker, and I perform my prayers in Arabic. I can go to a mosque in any country in the world and prayers will be performed in Arabic. 
 
 ## Arabic Dialects
 
@@ -46,11 +50,12 @@ There are many different dialects or variations in the way that the language is 
  
 The number of speakers in millions of various Arabic dialects. (Aldrich, 2018)
 
-•	Egyptian
-•	Gulf
-•	Iraqi
-•	Levantine
-•	North African
+* Egyptian
+* Gulf
+* Iraqi
+* Levantine
+* North African
+* Moder Standard Arabic
 
 ### Egyptian
 
@@ -110,32 +115,32 @@ I read dual-language books so that I can see the word in both English and Arabic
 
 Learning Arabic on your own can be a daunting task. These are a few steps to begin your journey:
 
-1.	Choose a dialect. Knowing your ultimate goal in learning Arabic will help you decide which dialect will be best for you. 
-2.	Learn the Arabic alphabet. Once you are familiar with the letters, sounds, and pronunciation, you can begin to read and learn new words. 
-3.	Use language learning tools. 
-•	Apps such as Drops, Memrise, Rosetta Stone, Duolingo, and Busuu can be downloaded on a smart device and used to develop vocabulary and begin learning basic grammar
-•	Podcasts such as ArabicPod101, Simple and Easy Arabic, Arabic Pod, Arabic in 60 Steps, Real Arabic, Levantine, and Linguaboost. 
-•	Watch movies or tv series in Arabic. Netflix has a selection of movies and tv programs in Arabic that you can watch with English subtitles. You can also search YouTube for Arabic tv series and movies. 
-•	Listen to Arabic music. Spotify has a section in their categories. There are playlists with more classical Arabic music, contemporary music, as well as music from a specific country. 
-•	Read books that are dual language. Books that have the story in English followed by Arabic or has Arabic on one side and English on the other will help you to find words and also understand how sentences are constructed. The Library of Arabic Literature has dual language Arabic-English books that are translations of Arabic poetry, philosophy, theology, fiction, and history. 
-•	If you have the time and ability, formal lessons are an option. Community colleges, universities, and even local mosques offer Arabic language courses. There are also online institutions that offer Arabic courses. 
-4.	Daily study. Set aside a set time everyday to learn new vocabulary and to review what you have already learned. 
-5.	Begin speaking. There are websites that will allow you to hold conversations with Arabic speakers. You can also find free classes at a local mosque or Arabic cultural center. If you have friends who speak Arabic, you can speak with them. 
-•	Natakallam is a website that connects someone who wants to learn Arabic with a refugee. The lessons are not free but you get the experience of speaking with a native speaker and also helping to support a refugee. 
-•	You can search for local mosques and see what Arabic language classes they have available. 
-•	Some cities have Arabic cultural centers that will also offer classes. 
-•	Google Arabic language classes and you should be able to find one that will fit your needs, whether it is online or in person. 
+ > 1.	Choose a dialect. Knowing your ultimate goal in learning Arabic will help you decide which dialect will be best for you. 
+ > 2.	Learn the Arabic alphabet. Once you are familiar with the letters, sounds, and pronunciation, you can begin to read and learn new words. 
+ > 3.	Use language learning tools. 
+ > •	Apps such as Drops, Memrise, Rosetta Stone, Duolingo, and Busuu can be downloaded on a smart device and used to develop vocabulary and begin learning basic grammar
+ > •	Podcasts such as ArabicPod101, Simple and Easy Arabic, Arabic Pod, Arabic in 60 Steps, Real Arabic, Levantine, and Linguaboost. 
+ > •	Watch movies or tv series in Arabic. Netflix has a selection of movies and tv programs in Arabic that you can watch with English subtitles. You can also search YouTube for Arabic tv series and movies. 
+ > •	Listen to Arabic music. Spotify has a section in their categories. There are playlists with more classical Arabic music, contemporary music, as well as music from a specific country. 
+ > •	Read books that are dual language. Books that have the story in English followed by Arabic or has Arabic on one side and English on the other will help you to find words and also understand how sentences are constructed. The Library of Arabic Literature has dual language Arabic-English books that are translations of Arabic poetry, philosophy, theology, fiction, and history. 
+ > •	If you have the time and ability, formal lessons are an option. Community colleges, universities, and even local mosques offer Arabic language courses. There are also online institutions that offer Arabic courses. 
+ > 4.	Daily study. Set aside a set time everyday to learn new vocabulary and to review what you have already learned. 
+ > 5.	Begin speaking. There are websites that will allow you to hold conversations with Arabic speakers. You can also find free classes at a local mosque or Arabic cultural center. If you have friends who speak Arabic, you can speak with them. 
+ > •	Natakallam is a website that connects someone who wants to learn Arabic with a refugee. The lessons are not free but you get the experience of speaking with a native speaker and also helping to support a refugee. 
+ > •	You can search for local mosques and see what Arabic language classes they have available. 
+ > •	Some cities have Arabic cultural centers that will also offer classes. 
+ > •	Google Arabic language classes and you should be able to find one that will fit your needs, whether it is online or in person. 
 
 ## Tips for Learning Arabic
 
-•	Download an Arabic keyboard on your phone, tablet, or computer. That way you can begin to type. 
-•	You can change your phone, tablet, or computer language to Arabic. Please be sure that you know enough Arabic to turn it back to English.
-•	Read the news and other media in Arabic.
-•	Write down words and phrases and memorize them.
-•	Learn to use an Arabic dictionary. Hans Wehr is the most used Arabic-English dictionary. Once you begin to use the dictionary, you can learn different roots and the different definitions that the roots take. 
-•	Listen to Arabic music and watch Arabic movies and tv shows. Begin using the subtitles and as you become more comfortable, turn the subtitles off. 
-•	Learn phrases and idioms that are unique to the dialect that you are learning. All languages are influenced by their culture and history and have special phrases and idioms unique to that language. By learning the idioms, you learn about the culture. Instagram has some accounts that give daily idioms with their definitions and how they are used, and they’re significance. An example of this is saying “how are you?” in Iraqi Arabic is “Shlonik?” which mean “What color are you?” and became part of the dialect due to an illness that ravaged the area. So you are asking if the person is healthy. It is unique to Iraq, although it is now spreading to other dialects due to Iraqis immigrating to other countries. 
-•	Be confident when you speak. You will make mistakes but speak with confidence and take the advice and help when you are corrected. 
+* •	Download an Arabic keyboard on your phone, tablet, or computer. That way you can begin to type. 
+* •	You can change your phone, tablet, or computer language to Arabic. Please be sure that you know enough Arabic to turn it back to English.
+* •	Read the news and other media in Arabic.
+* •	Write down words and phrases and memorize them.
+* •	Learn to use an Arabic dictionary. Hans Wehr is the most used Arabic-English dictionary. Once you begin to use the dictionary, you can learn different roots and the different definitions that the roots take. 
+* •	Listen to Arabic music and watch Arabic movies and tv shows. Begin using the subtitles and as you become more comfortable, turn the subtitles off. 
+* •	Learn phrases and idioms that are unique to the dialect that you are learning. All languages are influenced by their culture and history and have special phrases and idioms unique to that language. By learning the idioms, you learn about the culture. Instagram has some accounts that give daily idioms with their definitions and how they are used, and they’re significance. An example of this is saying “how are you?” in Iraqi Arabic is “Shlonik?” which mean “What color are you?” and became part of the dialect due to an illness that ravaged the area. So you are asking if the person is healthy. It is unique to Iraq, although it is now spreading to other dialects due to Iraqis immigrating to other countries. 
+* •	Be confident when you speak. You will make mistakes but speak with confidence and take the advice and help when you are corrected. 
 
 ## Bibliography
 
